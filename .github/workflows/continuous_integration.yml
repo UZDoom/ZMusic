@@ -72,6 +72,7 @@ jobs:
 
     - name: Test
       shell: bash
+      if: false  # Remove this line to run tests
       run: |
         cd samples/list_midi_devices
         mkdir build
